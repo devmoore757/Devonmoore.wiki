@@ -107,5 +107,5 @@ Assignment	assignmentId, courseId, title, dueDate, priority, notes, completed	St
 
 GitHub Repository/README Link: [Devonmoore/README.md at main · devmoore757/Devonmoore](https://github.com/devmoore757/Devonmoore/blob/main/README.md)
 
-GitHub Wiki Link: 
+GitHub Wiki Link: https://github.com/devmoore757/Devonmoore/wiki
 
