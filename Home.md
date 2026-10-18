@@ -4,8 +4,6 @@
 ### Instructor: Dr. Marwan Omar
 ### Date: October 18, 2026
 
-# PlanPilot — Android Mobile Application
-
 ## Project Overview
 
 Welcome to the PlanPilot project Wiki!
